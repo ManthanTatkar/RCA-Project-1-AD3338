@@ -1,6 +1,5 @@
-numpy
+streamlit
 pandas
-matplotlib
-scikit-learn
-jupyter
+numpy
+scikit-learn==1.8.0
 joblib
